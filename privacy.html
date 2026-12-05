@@ -8,7 +8,7 @@
 </head>
 <body>
 <h1>Privacy Policy</h1>
-<p>Effective date: 23 November 2026</p>
+<p>Effective date: 5 December 2026</p>
 <p>This policy applies to the apps published under the Appory name by Nguyen Le Bui Thao ("we", "us"). It explains what happens to your information when you use them. Not every app uses every service described here: the <a href="#our-apps">Our apps</a> section lists what each app uses.</p>
 
 <h2>The short version</h2>
@@ -48,7 +48,11 @@
 
 <h2 id="our-apps">Our apps</h2>
 <h3>Quick Print</h3>
-<p>Prints photos, documents, scans, web pages and text using Apple's AirPrint. Print jobs go from your device straight to the printer you select; we never see what you print. Uses: Apple App Store, RevenueCat, and optional Google Analytics for Firebase.</p>
+<p>Prints photos, documents, scans, web pages and text using Apple's AirPrint. Print jobs go from your device straight to the printer you select; we never see what you print. Uses: Apple App Store, RevenueCat, Firebase Remote Config, and optional Google Analytics for Firebase and Firebase Crashlytics.</p>
+<p><strong>Crash reports.</strong> If you choose App analytics, Firebase Crashlytics receives crash reports (stack traces, device model, OS version and app version) so we can fix problems, and RevenueCat receives the Firebase app instance identifier so subscription events can be matched to analytics.</p>
+<p><strong>Apple tracking request.</strong> After the welcome screens, Quick Print shows Apple's tracking request to everyone, whatever you chose in Privacy choices. If you allow it, RevenueCat receives your advertising identifier to attribute subscriptions to ad campaigns. Google receives advertising identifiers only if you also chose Measure our Google ads. Your answer does not affect printing, Premium access or purchases, and you can change it any time in iOS Settings &gt; Privacy &amp; Security &gt; Tracking.</p>
+<p><strong>App configuration.</strong> Each time the app starts, it downloads settings from Firebase Remote Config, such as the number of free prints. This request includes a Firebase installation identifier and technical information about the app and device. It does not include your photos, documents, scans or anything you type, and it does not depend on your Privacy choices.</p>
+<p><strong>Reminders.</strong> If you allow notifications, the app schedules occasional reminders on your device. They are created locally; no notification data is sent to us. You can turn reminders off in Settings &gt; Notifications or in iOS Settings.</p>
 
 <h3>Teleprompter</h3>
 <p>Shows your script on screen while you record video with the camera and microphone. Scripts and videos are stored only on your device; videos are saved to your photo library only when you choose to. Uses: Apple App Store, RevenueCat, and optional Google Analytics for Firebase and Firebase Crashlytics.</p>
